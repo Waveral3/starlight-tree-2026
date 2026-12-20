@@ -1,0 +1,25 @@
+{
+  "name": "给吕金珠的星光圣诞惊喜",
+  "short_name": "星光圣诞",
+  "description": "给吕金珠的暗夜粉雪 3D 互动星光圣诞树",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#05030a",
+  "theme_color": "#05030a",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
